@@ -1,0 +1,128 @@
+class Producto
+{
+    private int codigo;
+    private string nombre;
+    private double precio;
+    private int existencia;
+    public Producto(int codigo, string nombre, double precio, int existencia)
+    {
+        this.codigo = codigo;
+        this.Nombre = nombre;
+        this.Precio = precio;
+        this.Existencia = existencia;
+    }
+    public string Nombre
+    {
+        get { return nombre; }
+        set
+        {
+            if (!string.IsNullOrWhiteSpace(value))
+            {
+                nombre = value;
+            }
+            else
+            {
+                Console.WriteLine("Nombre inválido");
+            }
+        }
+    }
+
+    public double Precio
+    {
+        get { return precio; }
+        set
+        {
+            if (value > 0)
+            {
+                precio = value;
+            }
+            else
+            {
+                Console.WriteLine("Precio inválido");
+            }
+        }
+    }
+
+    public int Existencia
+    {
+        get { return existencia; }
+        set
+        {
+            if (value >= 0)
+            {
+                existencia = value;
+            }
+            else
+            {
+                Console.WriteLine("Existencia inválida");
+            }
+        }
+    }
+
+    public void vender(int cantidad)
+    {
+        if (cantidad > 0 && cantidad <= existencia)
+        {
+            existencia -= cantidad;
+            Console.WriteLine($"Se han vendido {cantidad} unidades de {nombre}. Existencia actual: {existencia}");
+        }
+        else
+        {
+            Console.WriteLine("Cantidad inválida o insuficiente existencia");
+        }
+    }
+
+    public void reabastecer(int cantidad)
+    {
+        if (cantidad > 0)
+        {
+            existencia += cantidad;
+            Console.WriteLine($"Se han reabastecido {cantidad} unidades de {nombre}. Existencia actual: {existencia}");
+        }
+        else
+        {
+            Console.WriteLine("Cantidad inválida");
+        }
+    }
+
+    public void mostrarInformacion()
+    {
+        Console.WriteLine($"Código: {codigo}, Nombre: {nombre}, Precio: {precio}, Existencia: {existencia}");
+    }
+
+    class Program
+    {
+        static void Main(string[] args)
+        {
+            Console.Write("Ingrese el código del producto: ");
+            int codigo = int.Parse(Console.ReadLine());
+
+            Console.Write("Ingrese el nombre del producto (ejemplo: refresco, lapicero, gomucho): ");
+            string nombre = Console.ReadLine();
+
+            Console.Write("Ingrese el precio del producto: ");
+            double precio = double.Parse(Console.ReadLine());
+
+            Console.Write("Ingrese la cantidad de producto: ");
+            int existencia = int.Parse(Console.ReadLine());
+
+            Producto producto1 = new Producto(codigo, nombre, precio, existencia);
+            producto1.mostrarInformacion();
+            producto1.vender(existencia);
+            producto1.reabastecer(existencia);
+            producto1.mostrarInformacion();
+
+            Producto producto2 = new Producto(codigo, nombre, precio, existencia);
+            producto2.mostrarInformacion();
+            producto2.vender(existencia);
+            producto2.reabastecer(existencia);
+            producto2.mostrarInformacion();
+
+            Producto producto3 = new Producto(codigo, nombre, precio, existencia);
+            producto3.mostrarInformacion();
+            producto3.vender(existencia);
+            producto3.reabastecer(existencia);
+            producto3.mostrarInformacion();
+        }
+    }
+}
