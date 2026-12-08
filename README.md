@@ -12,6 +12,5 @@ Por último, crear tres objetos, mostrar la información de cada uno y realizar 
 ##Hecho por: Grebel Jose Gaton
 
 
-https://github.com/user-attachments/assets/197202a0-e6de-4d51-a23a-a2940fc67796
+<img width="1341" height="736" alt="image" src="https://github.com/user-attachments/assets/ae59264f-b965-40c1-9797-c486cd994f13" />
 
-<img width="1106" height="615" alt="image" src="https://github.com/user-attachments/assets/11e2e1c3-ed84-4868-b08e-f6a97f7c222e" />
