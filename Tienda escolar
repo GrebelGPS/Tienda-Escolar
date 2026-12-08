@@ -94,6 +94,8 @@ class Producto
     {
         static void Main(string[] args)
         {
+            Console.WriteLine("Tienda Escolar");
+            Console.WriteLine("");
             Console.Write("Ingrese el código del producto 1: ");
             int codigo1 = int.Parse(Console.ReadLine());
 
@@ -112,6 +114,7 @@ class Producto
             producto1.reabastecer(existencia1);
             producto1.mostrarInformacion();
 
+            Console.WriteLine("");
             Console.Write("Ingrese el código del producto 2: ");
             int codigo2 = int.Parse(Console.ReadLine());
 
@@ -130,12 +133,13 @@ class Producto
             producto2.reabastecer(existencia2);
             producto2.mostrarInformacion();
 
+            Console.WriteLine("");
             Console.Write("Ingrese el código del producto 3: ");
             int codigo3 = int.Parse(Console.ReadLine());
 
             Console.Write("Ingrese el nombre del producto 3 (ejemplo: refresco, lapicero, gomucho): ");
             string nombre3 = Console.ReadLine();
-
+                
             Console.Write("Ingrese el precio del producto 3: ");
             double precio3 = double.Parse(Console.ReadLine());
 
