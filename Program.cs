@@ -1,4 +1,6 @@
-﻿class Program
+using System;  
+
+class Program
 {
     static void Main(string[] args)
     {
@@ -60,5 +62,4 @@
         producto3.reabastecer(existencia3);
         producto3.mostrarInformacion();
     }
-}
 }
