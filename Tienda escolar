@@ -1,10 +1,16 @@
-class Producto
-{
-    private int codigo;
+using System;
+using System.Collections.Generic;
+using System.Text;
+
+
+
+class Producto { 
+    
+     private int codigo;
     private string nombre;
     private double precio;
     private int existencia;
-    public Producto(int codigo, string nombre, double precio, int existencia)
+    public Producto (int codigo, string nombre, double precio, int existencia)
     {
         this.codigo = codigo;
         this.Nombre = nombre;
@@ -89,5 +95,6 @@ class Producto
     {
         Console.WriteLine($"Código: {codigo}, Nombre: {nombre}, Precio: {precio}, Existencia: {existencia}");
     }
+}
 
 
